@@ -2,6 +2,8 @@
 
 A backend banking API built with Node.js, Express.js, MongoDB, Mongoose, and JWT authentication.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/subhadeeplet/secure-banking-ledger-api)
+
 ## Features
 
 - User registration and login
@@ -58,6 +60,28 @@ server.js
 npm install
 copy .env.example .env
 npm run dev
+```
+
+## Deploy On Render
+
+1. Create a MongoDB Atlas database and copy the connection string.
+2. Click the **Deploy to Render** button above.
+3. Add these environment variables in Render:
+
+```text
+MONGO_URI
+JWT_SECRET
+EMAIL_USER
+CLIENT_ID
+CLIENT_SECRET
+REFRESH_TOKEN
+```
+
+4. Deploy the service.
+5. Test the live API root URL:
+
+```text
+GET https://your-service-name.onrender.com/
 ```
 
 ## Environment Variables
